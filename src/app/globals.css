@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+button {
+  cursor: pointer;
+}
+
+@theme {
+  --color-primary: #D9541F;
+  --color-secondary: #1E3A34;
+  --color-background: #FFFBF2;
+  --color-foreground: #1A1A1A;
+  --color-accent: #F1E8D9;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+:root {
+  --background: #FFFBF2;
+  --foreground: #1A1A1A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
